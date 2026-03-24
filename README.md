@@ -1,4 +1,4 @@
-# Gotham Security Corp — Mobile App (Gotham PD Edition)
+# Gotham Security Corp - Mobile App (Gotham PD Edition)
 
 React Native application for Gotham City Police Department field officers.
 
